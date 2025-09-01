@@ -1,7 +1,7 @@
 ## Zadanie: Implementacja klasy `Rectangle`
 
 ## Wymagania:
-
+xyz
 1. Utwórz klasę `Rectangle`, która będzie reprezentowała prostokąt.
 2. Klasa powinna mieć następujące prywatne pola:
    - `width` (typu `double`) - szerokość prostokąta
